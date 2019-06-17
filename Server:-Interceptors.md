@@ -72,3 +72,7 @@ end
 By default, the ActiveRecord Connection Reset interceptor and Output Metadata Timing interceptor
 are loaded into gruf unless explicitly told not to via the `use_default_interceptors` configuration
 parameter.
+
+----
+
+Next: [Server: Hooks](https://github.com/bigcommerce/gruf/wiki/Server%3A-Hooks)
