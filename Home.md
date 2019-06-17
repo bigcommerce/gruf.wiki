@@ -1,0 +1,43 @@
+# Gruf - Grpc RUby Framework
+
+This is the table of contents for the manual for using gruf. Please refer to the sections below.
+
+## Server
+
+* [Server: Installation]
+* [Server: Generating Stubs]
+* [Server: Creating Controllers]
+* [Server: Running Gruf and Command Line Options]
+* [Server: Authentication]
+* [Server: Interceptors]
+* [Server: Hooks]
+* [Server: Instrumentation and Logging]
+
+## Client
+
+* [Client: Installation]
+* [Client: Making Your First Call]
+* [Client: Interceptors]
+* [Client: Synchronized Calls]
+
+## Testing
+
+There is a gem specifically for easy testing with RSpec: [gruf-rspec](https://github.com/bigcommerce/gruf-rspec). Take a look at its README for more information.
+
+## Plugins
+
+You can build your own hooks and middleware for gruf; here's a list of known open source gems for
+gruf that you can use today:
+
+* [gruf-lightstep](https://github.com/bigcommerce/gruf-lightstep) - Provides a seamless
+[LightStep](https://lightstep.com) integration
+* [gruf-zipkin](https://github.com/bigcommerce/gruf-zipkin) - Provides a [Zipkin](https://zipkin.io)
+integration
+* [gruf-newrelic](https://github.com/bigcommerce/gruf-newrelic) - Easy [New Relic](https://newrelic.com/) integration
+* [gruf-commander](https://github.com/bigcommerce/gruf-commander) - Request/command-style validation and
+execution patterns for services
+* [gruf-profiler](https://github.com/bigcommerce/gruf-profiler) - Profiles and provides memory usage
+reports for clients and services
+* [gruf-circuit-breaker](https://github.com/bigcommerce/gruf-circuit-breaker) - Circuit breaker
+support for services
+
