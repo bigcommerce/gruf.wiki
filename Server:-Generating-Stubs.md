@@ -31,7 +31,7 @@ message GetJobResp {
 
 This will generate a new service called `demo.Jobs`, which will be available as a gRPC server stub when generated as `Demo::Jobs::Service`. 
 
-You can do this like so, after running `gem install grpc-tools` to get the `grpc_tools_ruby_protoc` binary:
+You can do this like so, after running `gem install grpc grpc-tools` to get the `grpc_tools_ruby_protoc` binary:
 
 ```bash
 grpc_tools_ruby_protoc --ruby_out=./ --grpc_out=./ ./Jobs.proto
