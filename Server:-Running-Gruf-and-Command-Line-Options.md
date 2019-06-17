@@ -22,3 +22,7 @@ Gruf comes baked in with a few command-line options for the binstub:
 
 These options will override whatever is passed in the Gruf configure block or
 initializer.
+
+----
+
+Next: [Server: Authentication](https://github.com/bigcommerce/gruf/wiki/Server%3A-Running-Gruf-and-Command-Line-Options)
