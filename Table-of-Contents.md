@@ -1,5 +1,3 @@
-# Gruf - Grpc RUby Framework
-
 This is the table of contents for the manual for using gruf. Please refer to the sections below.
 
 ## Server
