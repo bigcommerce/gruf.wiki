@@ -37,6 +37,8 @@ Note that exceptions raised in `before_server_start` will halt the execution cha
 `before_server_start` hooks, but will still execute the `after_server_stop` hooks as expected. Exceptions raised
 in `after_server_stop` will prevent further `after_server_stop` hooks from running.
 
+*Note*: Hooks are available in Gruf 2.7+ or later _only_.
+
 ----
 
 Next: [Server: Instrumentation and Logging](https://github.com/bigcommerce/gruf/wiki/Server%3A-Instrumentation-and-Logging)
