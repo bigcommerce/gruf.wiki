@@ -8,6 +8,8 @@ This allows you to easily treat your protobufs as a centralized, easy-to-find co
 
 ## Example Proto
 
+Let's create a new file, called `Jobs.proto`:
+
 ```proto
 syntax = "proto3";
 
@@ -27,7 +29,15 @@ message GetJobResp {
 }
 ```
 
-This will generate a new service called `demo.Jobs`, which will be available as a gRPC server stub when generated as `Demo::Jobs::Service`.
+This will generate a new service called `demo.Jobs`, which will be available as a gRPC server stub when generated as `Demo::Jobs::Service`. 
+
+You can do this like so, after running `gem install grpc-tools` to get the `grpc_tools_ruby_protoc` binary:
+
+```bash
+grpc_tools_ruby_protoc --ruby_out=./ --grpc_out=./ ./Jobs.proto
+```
+
+Once you do this, you'll find you now have your server/message stubs created for you.
 
 ----
 
