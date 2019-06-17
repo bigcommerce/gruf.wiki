@@ -8,11 +8,12 @@ class MyInterceptor < Gruf::Interceptors::ClientInterceptor
   end
 end
 
-::Gruf::Client.new(
-  service: ::Demo::ThingService,
+client = ::Gruf::Client.new(
+  service: ::Demo::Jobs,
   client_options: {
     interceptors: [MyInterceptor.new]
-  })
+  }
+)
 ```
 
 The `interceptors` option in `client_options` can accept either a `GRPC::ClientInterceptor` class or a
