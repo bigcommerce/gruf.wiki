@@ -2,9 +2,9 @@ This is the table of contents for the manual for using gruf. Please refer to the
 
 ## Server
 
-* [Server: Installation]
-* [Server: Generating Stubs]
-* [Server: Creating Controllers]
+* [Server: Installation](https://github.com/bigcommerce/gruf/wiki/Server:-Installation)
+* [Server: Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs)
+* [Server: Creating Controllers](https://github.com/bigcommerce/gruf/wiki/Server:-Creating-Controllers)
 * [Server: Running Gruf and Command Line Options]
 * [Server: Authentication]
 * [Server: Interceptors]
