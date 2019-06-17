@@ -100,3 +100,7 @@ rescue StandardError => e
   set_debug_info(e.message, e.backtrace)
 end
 ```
+
+----
+
+Next: [Running Gruf and Command Line Options]
