@@ -41,4 +41,4 @@ Once you do this, you'll find you now have your server/message stubs created for
 
 ----
 
-Next: [Creating Controllers]
+Next: [Creating Controllers](https://github.com/bigcommerce/gruf/wiki/Server:-Creating-Controllers)
