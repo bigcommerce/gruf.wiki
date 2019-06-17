@@ -23,4 +23,4 @@ if you are upgrading gruf between minor or major versions.
 
 ----
 
-Next: [Generating Stubs]
+Next: [Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs)
