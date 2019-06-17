@@ -49,7 +49,7 @@ end
 
 Note here we're assuming we have a `Job` ActiveRecord class that we're using to lookup the model. We recommend not exposing ActiveRecord models to controllers and using entity/repository and hexagonal architecture patterns, but for this example its fine. From there, we'll return in the method with our RPC response message:
 
-```
+```ruby
 def get_job
   job = ::Job.find(request.message.id)
   Demo::GetJobResp.new(id: job.id)
