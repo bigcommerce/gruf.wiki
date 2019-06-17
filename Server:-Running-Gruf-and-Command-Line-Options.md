@@ -25,4 +25,4 @@ initializer.
 
 ----
 
-Next: [Server: Authentication](https://github.com/bigcommerce/gruf/wiki/Server%3A-Running-Gruf-and-Command-Line-Options)
+Next: [Server: Authentication](https://github.com/bigcommerce/gruf/wiki/Server%3A-Authentication)
