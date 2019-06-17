@@ -18,6 +18,21 @@ Gruf.configure do |c|
 end
 ```
 
+### GRPC::RpcServer configuration
+
+To customize parameters for the underlying GRPC::RpcServer, such as the size of the gRPC thread pool,
+you can pass them in via Gruf.rpc\_server\_options.
+
+```ruby
+Gruf.configure do |c|
+  # The size of the underlying thread pool. No more concurrent requests can be made
+  # than the size of the thread pool.
+  c.rpc_server_options[:pool_size] = 100
+end
+```
+
+### Upgrading
+
 Make sure to review [UPGRADING.md](https://github.com/bigcommerce/gruf/blob/master/UPGRADING.md)
 if you are upgrading gruf between minor or major versions.
 
