@@ -6,10 +6,10 @@ This is the table of contents for the manual for using gruf. Please refer to the
 * [Server: Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs)
 * [Server: Creating Controllers](https://github.com/bigcommerce/gruf/wiki/Server:-Creating-Controllers)
 * [Server: Running Gruf and Command Line Options](https://github.com/bigcommerce/gruf/wiki/Server:-Running-Gruf-and-Command-Line-Options)
-* [Server: Authentication]
-* [Server: Interceptors]
-* [Server: Hooks]
-* [Server: Instrumentation and Logging]
+* [Server: Authentication](https://github.com/bigcommerce/gruf/wiki/Server%3A-Authentication)
+* [Server: Interceptors](https://github.com/bigcommerce/gruf/wiki/Server%3A-Interceptors)
+* [Server: Hooks](https://github.com/bigcommerce/gruf/wiki/Server%3A-Hooks)
+* [Server: Instrumentation and Logging](https://github.com/bigcommerce/gruf/wiki/Server%3A-Instrumentation-and-Logging)
 
 ## Client
 
