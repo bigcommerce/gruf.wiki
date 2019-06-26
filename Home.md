@@ -27,6 +27,7 @@ There is a gem specifically for easy testing with RSpec: [gruf-rspec](https://gi
 You can build your own hooks and middleware for gruf; here's a list of known open source gems for
 gruf that you can use today:
 
+* [gruf-prometheus](https://github.com/bigcommerce/gruf-prometheus) - Drop-in [Prometheus](https://prometheus.io/) support
 * [gruf-lightstep](https://github.com/bigcommerce/gruf-lightstep) - Provides a seamless
 [LightStep](https://lightstep.com) integration
 * [gruf-zipkin](https://github.com/bigcommerce/gruf-zipkin) - Provides a [Zipkin](https://zipkin.io)
