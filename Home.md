@@ -16,7 +16,7 @@ This is the table of contents for the manual for using gruf. Please refer to the
 * [Client: Installation](https://github.com/bigcommerce/gruf/wiki/Client%3A-Installation)
 * [Client: Making Your First Call](https://github.com/bigcommerce/gruf/wiki/Client%3A-Making-Your-First-Call)
 * [Client: Interceptors](https://github.com/bigcommerce/gruf/wiki/Client%3A-Interceptors)
-* [Client: Synchronized Calls](https://github.com/bigcommerce/gruf/wiki/Client%3A-Sychronized-Calls)
+* [Client: Synchronized Calls](https://github.com/bigcommerce/gruf/wiki/Client:-Synchronized-Calls)
 
 ## Testing
 
