@@ -61,4 +61,4 @@ very large values (such as binary or json data).
 
 ----
 
-Next: [Server: Testing](https://github.com/bigcommerce/gruf/wiki/Server-Testing)
+Next: [Server: Testing](https://github.com/bigcommerce/gruf/wiki/Server%3A-Testing)
