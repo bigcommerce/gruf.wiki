@@ -10,6 +10,7 @@ This is the table of contents for the manual for using gruf. Please refer to the
 * [Server: Interceptors](https://github.com/bigcommerce/gruf/wiki/Server%3A-Interceptors)
 * [Server: Hooks](https://github.com/bigcommerce/gruf/wiki/Server%3A-Hooks)
 * [Server: Instrumentation and Logging](https://github.com/bigcommerce/gruf/wiki/Server%3A-Instrumentation-and-Logging)
+* [Server: Testing](https://github.com/bigcommerce/gruf/wiki/Server:-Testing)
 
 ## Client
 
