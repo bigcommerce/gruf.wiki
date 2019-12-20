@@ -17,10 +17,7 @@ This is the table of contents for the manual for using gruf. Please refer to the
 * [Client: Making Your First Call](https://github.com/bigcommerce/gruf/wiki/Client%3A-Making-Your-First-Call)
 * [Client: Interceptors](https://github.com/bigcommerce/gruf/wiki/Client%3A-Interceptors)
 * [Client: Synchronized Calls](https://github.com/bigcommerce/gruf/wiki/Client:-Synchronized-Calls)
-
-## Testing
-
-There is a gem specifically for easy testing with RSpec: [gruf-rspec](https://github.com/bigcommerce/gruf-rspec). Take a look at its README for more information.
+* [Client: Testing](https://github.com/bigcommerce/gruf/wiki/Client:-Testing)
 
 ## Plugins
 
