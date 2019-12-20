@@ -61,4 +61,4 @@ very large values (such as binary or json data).
 
 ----
 
-Next: [Client: Installation](https://github.com/bigcommerce/gruf/wiki/Client:-Installation)
+Next: [Server: Testing](https://github.com/bigcommerce/gruf/wiki/Server-Testing)
