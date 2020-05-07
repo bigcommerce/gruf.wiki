@@ -27,7 +27,7 @@ you can pass them in via Gruf.rpc\_server\_options.
 Gruf.configure do |c|
   # The size of the underlying thread pool. No more concurrent requests can be made
   # than the size of the thread pool.
-  c.rpc_server_options[:pool_size] = 100
+  c.rpc_server_options = c.rpc_server_options.merge(pool_size: 100)
 end
 ```
 
