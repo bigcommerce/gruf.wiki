@@ -86,7 +86,7 @@ add_field_error(:email, :invalid_email, 'Email must be a valid email address!')
 You can then check for the existence of errors on the current request:
 
 ```ruby
-fail!(:invalid_request) if has_field_errors?
+fail!(:invalid_argument) if has_field_errors?
 ```
 
 ### Setting Debug Info
