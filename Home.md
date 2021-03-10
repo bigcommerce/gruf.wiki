@@ -39,4 +39,4 @@ reports for clients and services
 * [gruf-circuit-breaker](https://github.com/bigcommerce/gruf-circuit-breaker) - Circuit breaker
 support for services
 * [gruf-stackdriver-trace](https://github.com/atman-inc/gruf-stackdriver-trace) - Google Stackdriver support for gruf
-
+* [gruf-sentry](https://github.com/bigcommerce/gruf-sentry) - Integrated [Sentry.io](https://sentry.io/) support for gruf
