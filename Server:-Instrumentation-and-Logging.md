@@ -59,6 +59,15 @@ It's important to maintain a safe blacklist should you decide to log parameters;
 parameter sanitization on its own. We also recommend blacklisting parameters that may contain
 very large values (such as binary or json data).
 
+## Other Options
+
+There are other options for observability packaged as gems:
+
+* [gruf-lightstep](https://github.com/bigcommerce/gruf-lightstep) provides drop-in support for [LightStep](https://lightstep.com/) tracing
+* [gruf-prometheus](https://github.com/bigcommerce/gruf-prometheus) adds full support for [Prometheus](https://prometheus.io/) metrics in your Gruf applications
+* [gruf-zipkin](https://github.com/bigcommerce/gruf-zipkin) adds [ZipKin](https://zipkin.io/) support for gruf controllers
+* [gruf-stackdriver-trace](https://github.com/atman-inc/gruf-stackdriver-trace) adds [Google Stackdriver](https://cloud.google.com/products/operations) tracing
+
 ----
 
 Next: [Server: Testing](https://github.com/bigcommerce/gruf/wiki/Server%3A-Testing)
