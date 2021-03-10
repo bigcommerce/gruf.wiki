@@ -73,7 +73,7 @@ Note a new helper method: `fail!`. This method takes in a few arguments: first, 
 
 Since gRPC is a request/response RPC protocol, you don't send the errors back into the response object. Instead, you send BadStatus codes back to the calling client, which takes that in as exceptions. gRPC, however, allows you to attach "trailing metadata" to a BadStatus response. Gruf uses this to serialize errors into that trailing metadata, allowing for clients to deserialize the error payload and get more detailed error information (rather than just a status code).
 
-This error is normally serialized via JSON, but you can implement your own serialization method (such as serializing the error into protobuf) to standardize the error payloads your systems return. Just extend the `Gruf::Serializers::Errors::Base` class, and set the serializer via the `config.error_serializer=` attribute in an initializer.
+This error is normally serialized via JSON, but you can implement your own serialization method (such as serializing the error into protobuf) to standardize the error payloads your systems return. Just extend the `Gruf::Serializers::Errors::Base` class, and set the serializer via the `config.error_serializer=` attribute in an initializer. A good use case for this is creating an `Error` protobuf message, and using a serializer that serializes the Error object into that message, so you can have consistent, contractual, language-agnostic errors across your various systems.
 
 ### Custom Field Errors
 
