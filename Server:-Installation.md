@@ -31,6 +31,12 @@ Gruf.configure do |c|
 end
 ```
 
+[Gruf uses](https://github.com/bigcommerce/gruf/blob/bb3800e2487398cdf7acbdaef30e3927869f611f/lib/gruf/configuration.rb#L49) the [`DEFAULT_POOL_SIZE` from `grpc`](https://github.com/grpc/grpc/blob/master/src/ruby/lib/grpc/generic/rpc_server.rb#L163) to determine the default thread pool size - `30`. Therefore, each Gruf process can handle 30 concurrent requests.
+
+You should tune this number to match your application performance characteristics to ensure your application is not being starved of CPU or RAM. 
+
+Additionally, you will need to ensure that your ActiveRecord database connection pool size matches or exceeds the gRPC pool size if each thread needs to be able to make database calls concurrently. Your database (MySQL or Prostgres) max user connections setting should be adjusted to ensure each database connection in the ActiveRecord connection pool can establish a valid connection.
+
 ### Upgrading
 
 Make sure to review [UPGRADING.md](https://github.com/bigcommerce/gruf/blob/master/UPGRADING.md)
