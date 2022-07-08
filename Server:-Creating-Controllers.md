@@ -1,6 +1,6 @@
 Once you have your generated server stubs, you can bind them to controllers in your Ruby application.
 
-First, create a `app/rpc` directory in your application. This path is configurable, but Gruf by default looks here for gRPC controllers. 
+First, create a `app/rpc` directory in your application. This path is configurable, but Gruf by default looks here for gRPC controllers. Note that Gruf (as of 2.15+) uses [zeitwerk](https://github.com/fxn/zeitwerk) for managing the Gruf controller directory to allow for fast autoloading and reloading in dev. This means that you should adhere to [Zeitwerk's file structure standards](https://github.com/fxn/zeitwerk#file-structure) for creating your controllers.
 
 Using our example from the [Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs) page, we've got a `Demo::Jobs::Service` we want to bind to a new `Demo::JobController`, located at `app/rpc/demo/jobs_controller.rb`:
 
@@ -15,8 +15,11 @@ module Demo
     def get_job
       job = ::Job.find(request.message.id)
       Demo::GetJobResp.new(id: job.id)
-    rescue StandardError => _e
+    rescue ActiveRecord::RecordNotFound => _e
       fail!(:not_found, :job_not_found, "Failed to find Job with ID: #{request.message.id}")
+    rescue StandardError => e
+      set_debug_info(e.message, e.backtrace[0..4])
+      fail!(:internal, :internal, "ERROR: #{e.message}")
     end
   end
 end
@@ -64,8 +67,11 @@ This gives us a nice happy path for the GetJob call. But what happens if the job
 def get_job
   job = ::Job.find(request.message.id)
   Demo::GetJobResp.new(id: job.id)
-rescue StandardError => _e
+rescue ActiveRecord::RecordNotFound => _e
   fail!(:not_found, :job_not_found, "Failed to find Job with ID: #{request.message.id}")
+rescue StandardError => e
+  set_debug_info(e.message, e.backtrace[0..4])
+  fail!(:internal, :internal, "ERROR: #{e.message}")
 end
 ```
 
