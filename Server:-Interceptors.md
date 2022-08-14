@@ -73,6 +73,21 @@ By default, the ActiveRecord Connection Reset interceptor and Output Metadata Ti
 are loaded into gruf unless explicitly told not to via the `use_default_interceptors` configuration
 parameter.
 
+### Passing Context
+
+You can pass contextual data between interceptors - or down into the Gruf Controller - via the request's context hash. This can be done like so:
+
+```
+class MyInterceptor < ::Gruf::Interceptors::ServerInterceptor
+  def call
+    request.context[:foo] = 'bar'
+    yield
+  end
+end
+```
+
+This will then be available to the Gruf controller as a hash via `request.context`.
+
 ----
 
 Next: [Server: Hooks](https://github.com/bigcommerce/gruf/wiki/Server%3A-Hooks)
