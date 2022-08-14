@@ -17,6 +17,8 @@ Gruf comes baked in with a few command-line options for the binstub:
 | -h, --help | Displays the help message |
 | -v, --version | Displays the gruf version |
 | --host | Specify the server binding host |
+| --health-check | Serve the [default gRPC health check](https://github.com/grpc/grpc/blob/master/doc/health-checking.md) |
+| --services | Serve only the passed gRPC service classes |
 | --suppress-default-interceptors | Do not use the default interceptors for the server |
 | --backtrace-on-error | Push backtraces on exceptions to the error serializer |
 
