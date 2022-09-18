@@ -2,7 +2,7 @@ Once you have your generated server stubs, you can bind them to controllers in y
 
 First, create a `app/rpc` directory in your application. This path is configurable, but Gruf by default looks here for gRPC controllers. Note that Gruf (as of 2.15+) uses [zeitwerk](https://github.com/fxn/zeitwerk) for managing the Gruf controller directory to allow for fast autoloading and reloading in dev. This means that you should adhere to [Zeitwerk's file structure standards](https://github.com/fxn/zeitwerk#file-structure) for creating your controllers.
 
-Using our example from the [Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs) page, we've got a `Demo::Jobs::Service` we want to bind to a new `Demo::JobController`, located at `app/rpc/demo/jobs_controller.rb`:
+Using our example from the [Generating Stubs](https://github.com/bigcommerce/gruf/wiki/Server:-Generating-Stubs) page, we've got a `Demo::Jobs::Service` we want to bind to a new `Demo::JobsController`, located at `app/rpc/demo/jobs_controller.rb`:
 
 ```ruby
 module Demo
