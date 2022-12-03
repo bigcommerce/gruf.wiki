@@ -24,7 +24,7 @@ From there, you inject it into your service class:
 module Accounts
   class Service
     def initialize(client: nil)
-      @client = client || Accounts::Client.new(hostname: 'my.hostname:1234')
+      @client = client || ::Accounts::Client.new(hostname: 'my.hostname:1234')
     end
     
     def create(name:)
@@ -40,7 +40,7 @@ end
 Or something similar. From there, you can just inject a dummy client in tests:
 
 ```ruby
-describe Accounts::Service
+describe Accounts::Service do
   let(:service) { described_class.new(client: client) }
   let(:client) { double(:client, call: call_result) }
 
@@ -50,7 +50,7 @@ describe Accounts::Service
 
     subject { service.create(name: name) }
 
-    it 'should create the account' do
+    it 'creates the account' do
       expect(subject).to be_a(AccountEntity)
       expect(subject.name).to eq name
     end
