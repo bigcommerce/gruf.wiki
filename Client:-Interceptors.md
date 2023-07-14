@@ -28,6 +28,38 @@ take an optional alternative approach: rather than having separate methods for e
 
 Note that you _must_ yield back the block when building a client interceptor, so that the call can be executed.
 
+
+### Example: Adding a JWT to outgoing metadata
+
+First, create an interceptor:
+
+```ruby
+class MyInterceptor < ::Gruf::Interceptors::ClientInterceptor
+  def call(request_context:)
+    request_context.metadata[:jwt] = JwtGenerator.build
+    yield
+  end
+end
+```
+
+Then in your gruf client instantiation:
+
+```ruby
+client = Gruf::Client.new(
+  service: ::MyRpcService,
+  options: {
+    hostname: "0.0.0.0:9000" # address of service
+  },
+  client_options: {
+    interceptors: [MyInterceptor.new]
+  }
+)
+req = MyReq.new(name: 'foo')
+client.call(:MyEndpoint, req)
+```
+
+This will run your interceptor for each call with that client.
+
 ----
 
 Next: [Client: Synchronized Calls](https://github.com/bigcommerce/gruf/wiki/Client:-Synchronized-Calls)
