@@ -51,12 +51,12 @@ It comes with a few more options as well:
 | ------ | ----------- | ------- |
 | formatter | The formatter to use. By default `:plain` and `:logstash` are supported. | `:logstash` |
 | log_parameters | If set to true, will log parameters in the response | `false` |
-| blacklist | An array of parameter key names to redact from logging, in path.to.key format | `[]` |
+| blocklist | An array of parameter key names to redact from logging, in path.to.key format | `[]` |
 | redacted_string | The string to use for redacted parameters. | `REDACTED` |
 | ignore_methods | An array of method names to ignore from logging. E.g. `['namespace.health.check']` | `[]` |
 
-It's important to maintain a safe blacklist should you decide to log parameters; gruf does no
-parameter sanitization on its own. We also recommend blacklisting parameters that may contain
+It's important to maintain a safe blocklist should you decide to log parameters; gruf does no
+parameter sanitization on its own. We also recommend blocklisting parameters that may contain
 very large values (such as binary or json data).
 
 ## Other Options
